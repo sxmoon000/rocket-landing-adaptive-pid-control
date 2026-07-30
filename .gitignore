@@ -1,0 +1,46 @@
+# MATLAB
+*.asv
+*.m~*
+*.slxc
+*.slx.autosave
+*.slx.original
+*.mlappinstall
+sccprj/
+slprj/
+*.mex*
+*.p
+*.sldd
+
+# Simulink
+*.slxc
+*.slx.r*
+*.slx.original
+slprj/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# OS generics
+Thumbs.db
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
